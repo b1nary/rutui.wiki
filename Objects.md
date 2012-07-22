@@ -1,106 +1,77 @@
 # Objects
-* [BaseObject](#BaseObject)
 
-asdasdasd
+Objects are groups of Pixels with additional 
 
-asd
-a
-sd
-as
-dasd$
+* [BaseObject]()
 
+asdasdasdf
 
+asdasdasdf
+asdasdasdf
+asdasdasdf
 
-asdasdasd
+asdasdasdf
+asdasdasdf
+asdasdasdf
 
-asd
-a
-sd
-as
-dasd
+asdasdasdf
+asdasdasdf
+asdasdasdf
+asdasdasdf
+asdasdasdf
+asdasdasdf
+asdasdasdf
+asdasdasdf
+asdasdasdf
+asdasdasdf
+asdasdasdf
+asdasdasdf
+asdasdasdf
+asdasdasdf
+asdasdasdf
 
+asdasdasdf
+asdasdasdf
+asdasdasdf
+asdasdasdf
+asdasdasdf
+asdasdasdf
 
-
-asdasdasd
-
-asd
-a
-sd
-as
-dasd
-
-
-
-asdasdasd
-
-asd
-a
-sd
-as
-dasd
-
-
-
-asdasdasd
-
-asd
-a
-sd
-as
-dasd
+asdasdasdf
+asdasdasdf
+asdasdasdf
 
 
+asdasdasdf
+asdasdasdf
+asdasdasdf
 
-asdasdasd
 
-asd
-a
-sd
-as
-dasd
+asdasdasdf
+asdasdasdf
+asdasdasdf
 
 
 
-
-asdasdasd
-
-asd
-a
-sd
-as
-dasd
+asdasdasdf
+asdasdasdf
+asdasdasdf
 
 
 
-
-asdasdasd
-
-asd
-a
-sd
-as
-dasd
+asdasdasdf
+asdasdasdf
+asdasdasdf
 
 
 
-
-asdasdasd
-
-asd
-a
-sd
-as
-dasd
+asdasdasdf
+asdasdasdf
+asdasdasdf
 
 
 
-
-asdasdasd
-
-asd
-a
-sd
-as
-dasd
-
-## BaseObject
+asdasdasdf
+asdasdasdf
+asdasdasdf
+## BaseObject [BaseObject]
