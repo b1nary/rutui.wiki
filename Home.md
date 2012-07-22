@@ -1,3 +1,3 @@
 Welcome to the rutui wiki!
 
-*  [BasicObjects](wiki/BasicObjects)
+*  [Basic Objects](wiki/Basic Objects)
