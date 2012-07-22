@@ -45,6 +45,8 @@ obj.set_pixel(x,y,RuTui::Pixel.random) # Set Position on map
 
 "**Read more about the _BaseObject_ class ~ rDoc**":http://rubydoc.info/github/b1nary/rutui/BaseObject
 
+***
+
 h2. <a name="Lines">~</a> Line - drawing lines
 
 Lines are very simple but they can only draw straight.
@@ -69,6 +71,8 @@ line.create
 
 "**Read more about the _Line_ class ~ rDoc**":http://rubydoc.info/github/b1nary/rutui/Line
 
+***
+
 h2. <a name="Box">~</a> Box - drawing boxes
 
 Boxes are a little more awesome than lines, but still pretty lame. 
@@ -82,6 +86,8 @@ box.create
 
 "**Read more about the _Box_ class ~ rDoc**":http://rubydoc.info/github/b1nary/rutui/Box
 
+***
+
 h2. <a name="Text">~</a> Text - drawing text
 
 Text is another one if our most basic elements, and you may guessed right, it writes text.
@@ -91,6 +97,8 @@ RuTui::Text.new({ :text => "Yay", :rainbow => true })
 ```
 
 "**Read more about the _Text_ class ~ rDoc**":http://rubydoc.info/github/b1nary/rutui/Text
+
+***
 
 h2. <a name="Circle">~</a> Circle - drawing circles
 
