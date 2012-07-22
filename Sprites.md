@@ -29,6 +29,8 @@ sprite.set_current :left
 
 [**More about the *Sprite* class at rDoc**](http://rubydoc.info/github/b1nary/rutui/Sprite)
 
+***
+
 ## Example Sprite AXX file
 Note that Elements with the same ---TAG--- get grouped in the Sprite system
 
