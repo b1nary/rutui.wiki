@@ -2,7 +2,7 @@
 
 Objects are groups of Pixels with additional 
 
-* [BaseObject][]
+* "BaseObject - the most basic one":#BaseObject
 
 asdasdasdf
 
