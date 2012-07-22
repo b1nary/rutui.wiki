@@ -1,77 +1,72 @@
 h1. Objects
 
-Objects are groups of Pixels with additional 
+Objects are groups of Pixels with additional meta data like there position. 
+There are some different Objects already, but it's easy to create your own if you need to.
+``` ruby
+puts "Some epic objects!"
+```
+before you wonder, all attributes you can set to objects are normally aviable as public attributes.
+``` ruby
+line.length = 20
+```
 
+***
+
+*Basic Objects*
 * "BaseObject - the most basic one":#BaseObject
+* "Line - drawing lines":#Lines
+* "Box - drawing boxes":#Box
+* "Text - drawing text":#Text
 
-asdasdasdf
+*Additional Objects*
 
-asdasdasdf
-asdasdasdf
-asdasdasdf
+***
 
-asdasdasdf
-asdasdasdf
-asdasdasdf
+h2. <a name="BaseObject">~</a> BaseObject - the most basic one
 
-asdasdasdf
-asdasdasdf
-asdasdasdf
-asdasdasdf
-asdasdasdf
-asdasdasdf
-asdasdasdf
-asdasdasdf
-asdasdasdf
-asdasdasdf
-asdasdasdf
-asdasdasdf
-asdasdasdf
-asdasdasdf
-asdasdasdf
+All Objects are just childs from this object, you can easily avoid this for your future objects but the implementeded one all use it. You can also easily take this class to create simple objects like that:
 
-asdasdasdf
-asdasdasdf
-asdasdasdf
-asdasdasdf
-asdasdasdf
-asdasdasdf
+``` ruby
+object = [[RuTui::Pixel.random,nil],
+	  [nil,RuTui::Pixel.random]]
+obj = RuTui::BaseObject.new({ :x => 2, :y => 2, :obj => object })
+```
 
-asdasdasdf
-asdasdasdf
-asdasdasdf
+One if the things you can do with an BaseObject (and all childs for sure) is moving objects
+``` ruby
+obj.move(-2,2) # Move relative
+obj.set_position(10,12) # Set Position on map
+```
 
+And another thing you may need (here and everywhere) is Pixel editing
+``` ruby
+obj.get_pixel(x,y) # Returns a pixel
+obj.set_pixel(x,y,RuTui::Pixel.random) # Set Position on map
+```
 
-asdasdasdf
-asdasdasdf
-asdasdasdf
+h2. <a name="Lines">~</a> Line - drawing lines
 
+Lines are very simple but they can only draw straight.
+``` ruby
+line = RuTui::Line.new({ :x => 1, :y => 2, :length => 10, :direction => :vertical })
+```
 
-asdasdasdf
-asdasdasdf
-asdasdasdf
+Instead of _*:vertical*_ you can use _*:horizontal*_
 
+Also you can set the Pixel types which are used.
 
+``` ruby
+line.pixel = Pixel.new(1,2,"-")
+line.endpixel = Pixel.new(1,2,"*")
+# Endpixel => *------ <= Pixel
+```
 
-asdasdasdf
-asdasdasdf
-asdasdasdf
+If you have changed your object in any way, you may re-create it
+``` ruby
+line.create
+```
 
-
-
-asdasdasdf
-asdasdasdf
-asdasdasdf
+h2. <a name="Box">~</a> Box - drawing boxes
 
 
-
-asdasdasdf
-asdasdasdf
-asdasdasdf
-
-
-
-asdasdasdf
-asdasdasdf
-asdasdasdf
-h4. <a name="BaseObject">~</a> BaseObject - the most basic one
+h2. <a name="Text">~</a> Text - drawing text
