@@ -1,4 +1,4 @@
-# Objects
+h1. Objects
 
 Objects are groups of Pixels with additional 
 
@@ -74,4 +74,4 @@ asdasdasdf
 asdasdasdf
 asdasdasdf
 asdasdasdf
-##<a name="BaseObject">~</a> BaseObject
+h4. <a name="BaseObject">~</a> BaseObject - the most basic one
