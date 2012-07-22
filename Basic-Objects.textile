@@ -5,6 +5,7 @@ There are some different Objects already, but it's easy to create your own if yo
 ``` ruby
 puts "Some epic objects!"
 ```
+
 before you wonder, all attributes you can set to objects are normally aviable as public attributes.
 ``` ruby
 line.length = 20
