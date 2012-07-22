@@ -9,3 +9,10 @@ Welcome to the rutui wiki!
 *  [FIGlet Fonts](wiki/FIGlet Fonts) epic fonttype
 *  [AXX Images](wiki/AXX Images) Simple image system
 *  [Sprites](wiki/Sprites) Sprites & animations
+
+***
+
+## Future
+*  real testing
+*  may make windows support
+*  moar stuff :3
