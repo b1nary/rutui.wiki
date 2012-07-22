@@ -18,8 +18,6 @@ line.length = 20
 * "Box - drawing boxes":#Box
 * "Text - drawing text":#Text
 
-*Additional Objects*
-
 ***
 
 h2. <a name="BaseObject">~</a> BaseObject - the most basic one
@@ -44,6 +42,8 @@ obj.get_pixel(x,y) # Returns a pixel
 obj.set_pixel(x,y,RuTui::Pixel.random) # Set Position on map
 ```
 
+"**Read more about _BaseObject_ class ~ rDoc**":http://rubydoc.info/github/b1nary/rutui/BaseObject
+
 h2. <a name="Lines">~</a> Line - drawing lines
 
 Lines are very simple but they can only draw straight.
@@ -65,6 +65,8 @@ If you have changed your object in any way, you may re-create it
 ``` ruby
 line.create
 ```
+
+"**Read more about _Line_ class ~ rDoc**":http://rubydoc.info/github/b1nary/rutui/Line
 
 h2. <a name="Box">~</a> Box - drawing boxes
 
