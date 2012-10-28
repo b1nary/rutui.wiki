@@ -14,7 +14,7 @@ Now we add an static content to the screen
 screen.add_static RuTui::Text.new({ :x => 1, :y  => 1, :text => "Hallo world" })
 ```
 
-at least we draw the screen
+then we have to draw the screen
 ``` ruby
 screen.draw
 ```
@@ -27,7 +27,7 @@ screen = RuTui::Screen.new
 screen.add_static RuTui::Text.new({ :x => 1, :y  => 1, :text => "use WASD or q/CTRL+C to quit" })
 ```
 
-But this time we use the super epic app/game loop!
+But this time we use the super app/game loop!
 ``` ruby
 RuTui::ScreenManager.loop({ :autofit => true, :autodraw => false }) do |key|
 	break if key == 3 or key.chr == "q" # 3 = CTRL+C
