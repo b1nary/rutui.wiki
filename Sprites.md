@@ -1,6 +1,6 @@
 # Sprites
 
-Sprites are awesome, they are always awesome. Making stuff simply more dynamic. But sprites in ASCII are kind of different, but atleast similar.
+Sprites are awesome, they are always awesome. Making stuff simply more dynamic.
 
 ``` ruby
 sprite = RuTui::Sprite.new({ :x => 3, :y => 5, :file => 'space-invader_sprite.axx' })
