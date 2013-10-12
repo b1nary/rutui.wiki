@@ -48,5 +48,6 @@ and ***:autodraw*** which draws the screen each time a key input has made.
 With this approach you are able to maintain and switch multiple screens.
 
 ``` ruby
-ScreenManager.set_current :any_other_screen
+RuTui::ScreenManager.add :your_other_screen, other_screen_object
+ScreenManager.set_current :your_other_screen
 ```
