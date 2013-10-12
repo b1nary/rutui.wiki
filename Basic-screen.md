@@ -19,15 +19,15 @@ screen.draw
 
 ## A little advanced
 
-Again we create a screen and add it to the screenmanager
+Again we create a screen and add some static content
 ``` ruby
 screen = RuTui::Screen.new
-RuTui::ScreenManager.add :default, screen
+screen.add_static RuTui::Text.new({ :x => 1, :y  => 1, :text => "use WASD or q/CTRL+C to quit" })
 ```
 
-Then we add some static content
+Then we add the screen to the ScreenManager (as :default screen)
 ``` ruby
-screen.add_static RuTui::Text.new({ :x => 1, :y  => 1, :text => "use WASD or q/CTRL+C to quit" })
+RuTui::ScreenManager.add :default, screen
 ```
 
 But this time we use the build-in loop
@@ -43,3 +43,10 @@ This works directly with *stty* and returns ascii values.
 What we also do is ***:autofit*** what repairs the screen when the size is changed (default: true) 
 
 and ***:autodraw*** which draws the screen each time a key input has made.
+
+## Switching Screens
+With this approach you are able to maintain and switch multiple screens.
+
+``` ruby
+ScreenManager.set_current :any_other_screen
+```
