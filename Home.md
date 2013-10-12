@@ -9,7 +9,7 @@ Get an idea how the things work, start with the screen overfew.
 *  [Themes](wiki/Themes) Create and manipulate themes
 
 ***
-## Objects
+## Drawable objects
 
 *  [Basic Objects](wiki/Basic Objects) lines, boxes, circles, text$
 *  [Tables](wiki/Tables) sortable tables
