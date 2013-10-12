@@ -49,3 +49,19 @@ RuTui::ScreenManager.loop({ :autodraw => true }) do |key|
 	end
 end
 ```
+
+## Add & remove rows
+```ruby
+@table.add [4,"Another","Random","Row"]
+@table.delte 3
+```
+
+## Read and set data
+All data is accessible via attributes, like
+```ruby
+@table.table # returns the data table
+```
+To set and restructure the whole data table use
+```ruby
+@table.set_table new_table
+```
