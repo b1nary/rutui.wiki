@@ -8,6 +8,7 @@ Theme.use :light
 ```
 
 ## Set or get (current) theme value
+You can use this on the default theme values or create own, themes are fully flexible.
 ```ruby
 Theme.get KEY
 Theme.set KEY, VALUE
