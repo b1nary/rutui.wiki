@@ -1,0 +1,28 @@
+Tables are an nice way to present some data. All tables are sortable by their columns and vertical plus horizontal Highlighting is build in.
+
+## Create a new table
+
+```ruby
+screen = RuTui::Screen.new
+@table = RuTui::Table.new({ 
+	:x => 1, # X Position (must have)
+	:y  => 1, # Y Position (must have)
+	:highlight_direction => :horizontal, # direction which can be highlighted, default :horizontal 
+	:table => [
+		[1,"Some", "random","example"],
+		[2,"text", "presented", "in"],
+		[3,"an", "table","plus some random way to long text"]
+	], # table content (rows should have the same size)
+	:cols => [
+		{ :title => "ID", :color => Pixel.random.fg, :title_color => Pixel.random.fg, :length => 3 },
+		{ :title => "Col 1", :color => Pixel.random.fg, :title_color => Pixel.random.fg },
+		{ :title => "Col 2", :color => Pixel.random.fg, :title_color => Pixel.random.fg },
+		{ :title => "Col 3", :color => Pixel.random.fg, :title_color => Pixel.random.fg, :max_length => 10 }
+	], # cols definitions, NOTE: :max_length & :length
+	:header => true, # show the header
+	:hover => 32, # hover color (default: none)
+	:background => 30 # background color (default: by theme)
+	:foreground => 122 # foreground color (default: by theme)
+})
+screen.add @table
+```
