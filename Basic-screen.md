@@ -1,10 +1,8 @@
-# Basic Screen
-
 Lets create a basic screen where we can draw our stuff to.
 
 ## Very basic
 
-At first we need to create a Screen
+At first we need to create a screen
 ``` ruby
 screen = RuTui::Screen.new
 ```
