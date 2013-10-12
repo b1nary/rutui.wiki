@@ -1,6 +1,6 @@
 ### Welcome to the rutui wiki!
 
-Get an idea how the things work, start with the Screen tutorial
+Get an idea how the things work, start with the screen overfew.
 
 *  [Screens](wiki/Basic Screen) build a basic screen and more
 *  [Colors](wiki/Colors) colors, colors, colors!
