@@ -1,3 +1,4 @@
+***
 ### Welcome to the rutui wiki!
 
 Get an idea how the things work, start with the screen overfew.
@@ -8,7 +9,6 @@ Get an idea how the things work, start with the screen overfew.
 *  [Themes](wiki/Themes) Create and manipulate themes
 
 ***
-
 ## Objects
 
 *  [Basic Objects](wiki/Basic Objects) lines, boxes, circles, text$
