@@ -7,6 +7,8 @@ Get an idea how the things work, start with the screen overfew.
 *  [Colors](wiki/Colors) colors, colors, colors!
 *  [Themes](wiki/Themes) Create and manipulate themes
 
+***
+
 ## Objects
 
 *  [Basic Objects](wiki/Basic Objects) lines, boxes, circles, text$
@@ -16,8 +18,3 @@ Get an idea how the things work, start with the screen overfew.
 *  [Sprites](wiki/Sprites) Sprites & animations
 
 ***
-
-## Future
-*  real testing
-*  may make windows support
-*  moar stuff :3
