@@ -17,7 +17,7 @@ screen = RuTui::Screen.new
 		{ :title => "ID", :title_color => Pixel.random.fg, :length => 3 },
 		{ :title => "Col 1", :color => Pixel.random.fg, :title_color => Pixel.random.fg },
 		{ :title => "Col 2", :color => Pixel.random.fg, :title_color => Pixel.random.fg },
-		{ :title => "Col 3", :title_color => Pixel.random.fg, :max_length => 10 }
+		{ :title => "Col 3", :max_length => 10 }
 	], # cols definitions, NOTE: :max_length & :length
 	:header => true, # show the header
 	:hover => 32, # hover color (default: none)
