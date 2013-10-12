@@ -2,6 +2,7 @@ Welcome to the rutui wiki!
 
 *  [Basic Screen](wiki/Basic Screen) build a basic screen
 *  [Colors](wiki/Colors) colors, colors, colors!
+*  [Themes](wiki/Themes) Create and manipulate themes
 
 ## Objects
 
