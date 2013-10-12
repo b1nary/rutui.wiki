@@ -1,5 +1,5 @@
 ***
-### Welcome to the rutui wiki!
+### Welcome to the RuTui wiki!
 
 Get an idea how the things work, start with the screen overfew.
 
