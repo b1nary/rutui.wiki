@@ -17,7 +17,6 @@ The loop blocks on key events. (If you want to make an ongoing loop, but autodra
 RuTui::ScreenManager.loop({ :autofit => true, :autodraw => false }) do |key|
 	break if key == 3 or key.chr == "q" # 3 = CTRL+C
 end
-
+```
 * ```:autofit``` autofit window size when size changes
 * ```:autodraw``` draw after key input
-```
