@@ -20,3 +20,6 @@ end
 ```
 * ```:autofit``` autofit window size when size changes
 * ```:autodraw``` draw after key input
+
+## Multiple Screens
+Create and splash screen, loading screens whatever on different screens and toggle as you need them.
