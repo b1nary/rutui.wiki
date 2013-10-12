@@ -1,8 +1,8 @@
 # Colors!
 
-We have colors, lots of them! or have we? Atleast in Linux's xterm are 255 Colors aviable, please report if you test on other plattforms. Except windows, until there is an offical support from my side. (Also in future this would be limited to 16 colors i guess) ANYWAY... There are Colors!!!  
+We have colors, lots of them! or have we? Atleast in Linux's xterm are 255 Colors available, please report if you test on other plattforms. Except windows, until there is an offical support from my side. (Also in future this would be limited to 16 colors i guess) ANYWAY... There are Colors!!!  
 
-![Aviable Colors](http://i.imgur.com/pV0oaVt.png)
+![available Colors](http://i.imgur.com/pV0oaVt.png)
 
 There also is an example file [example/colors.rb](https://github.com/b1nary/rutui/blob/master/examples/colors.rb) which produces exactly that output.
 
