@@ -19,9 +19,15 @@ screen.draw
 
 ## A little advanced
 
-Again we create a screen and add some static content
+Again we create a screen and add it to the screenmanager
 ``` ruby
 screen = RuTui::Screen.new
+RuTui::ScreenManager.add :default, screen
+RuTui::ScreenManager.set_current :default
+```
+
+Then we add some static content
+``` ruby
 screen.add_static RuTui::Text.new({ :x => 1, :y  => 1, :text => "use WASD or q/CTRL+C to quit" })
 ```
 
