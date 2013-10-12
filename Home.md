@@ -13,7 +13,7 @@ Get an idea how the things work, start with the screen overfew.
 
 *  [Basic Objects](wiki/Basic Objects) lines, boxes, circles, text$
 *  [Tables](wiki/Tables) sortable tables
-*  [Textfield](wiki/Textfield) text input with textfields
+*  [Textfields](wiki/Textfields) text input with textfields
 *  [FIGlet Fonts](wiki/FIGlet Fonts) epic fonttype
 *  [AXX Images](wiki/AXX Images) Simple image system
 *  [Sprites](wiki/Sprites) Sprites & animations
