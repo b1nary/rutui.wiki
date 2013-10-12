@@ -1,5 +1,3 @@
-# AXX images
-
 The moment i realized i need an simple *image* filetype, was already to late to pick a name. As soon as i realized my extension was called *axx*. So then, it should be **axx**. Its a simple but portable format to load pixel based maps/objects from a file.
 
 ### Usage
