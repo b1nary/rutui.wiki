@@ -45,11 +45,11 @@ RuTui::ScreenManager.add :your_other_screen, other_screen_object
 ScreenManager.set_current :your_other_screen
 ```
 
-## Options on Screen object
-```@screen.rescreen``` # re-calcluate terminal
-```@screen.get_default``` # get default pixel
-```@screen.set_default Pixel.random``` # set default pixel
-```@screen.add_static OBJECT``` # add static object
-```@screen.add OBJECT``` # add object
-```@screen.delete OBJECT``` # delete object
-```@screen.draw``` # draw screen
+## Methods on Screen object
+* ```@screen.rescreen``` # re-calcluate terminal
+* ```@screen.get_default``` # get default pixel
+* ```@screen.set_default Pixel.random``` # set default pixel
+* ```@screen.add_static OBJECT``` # add static object
+* ```@screen.add OBJECT``` # add object
+* ```@screen.delete OBJECT``` # delete object
+* ```@screen.draw``` # draw screen
