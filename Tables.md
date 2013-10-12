@@ -33,3 +33,19 @@ Basicly you just tell the table which column should be ordered
 ```ruby
 @table.sort 1
 ```
+
+## Full sorting example with highlighting
+```ruby
+@table.highlight_direction = :vertical
+
+RuTui::ScreenManager.loop({ :autodraw => true }) do |key|
+	break if key.chr == "q" or key == 3 # CTRL+C
+
+	(@table.highlight += 1) if key.chr == "d" and highlight < @table.width-1
+	(@table.highlight -= 1) if key.chr == "a" and highlight >= 1
+	
+	if key.chr == "x"
+		@table.sort @table.highlight
+	end
+end
+```
