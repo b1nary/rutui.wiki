@@ -1,6 +1,6 @@
-Welcome to the rutui wiki!
+Get an idea how the things work, start with the Screen tutorial
 
-*  [Basic Screen](wiki/Basic Screen) build a basic screen
+*  [Screens](wiki/Basic Screen) build a basic screen and more
 *  [Colors](wiki/Colors) colors, colors, colors!
 *  [Themes](wiki/Themes) Create and manipulate themes
 
