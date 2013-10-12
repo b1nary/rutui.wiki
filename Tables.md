@@ -14,10 +14,10 @@ screen = RuTui::Screen.new
 		[3,"an", "table","plus some random way to long text"]
 	], # table content (rows should have the same size)
 	:cols => [
-		{ :title => "ID", :color => Pixel.random.fg, :title_color => Pixel.random.fg, :length => 3 },
+		{ :title => "ID", :title_color => Pixel.random.fg, :length => 3 },
 		{ :title => "Col 1", :color => Pixel.random.fg, :title_color => Pixel.random.fg },
 		{ :title => "Col 2", :color => Pixel.random.fg, :title_color => Pixel.random.fg },
-		{ :title => "Col 3", :color => Pixel.random.fg, :title_color => Pixel.random.fg, :max_length => 10 }
+		{ :title => "Col 3", :title_color => Pixel.random.fg, :max_length => 10 }
 	], # cols definitions, NOTE: :max_length & :length
 	:header => true, # show the header
 	:hover => 32, # hover color (default: none)
