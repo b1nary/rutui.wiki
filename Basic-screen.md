@@ -23,7 +23,6 @@ Again we create a screen and add it to the screenmanager
 ``` ruby
 screen = RuTui::Screen.new
 RuTui::ScreenManager.add :default, screen
-RuTui::ScreenManager.set_current :default
 ```
 
 Then we add some static content
