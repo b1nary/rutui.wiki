@@ -1,6 +1,6 @@
 Themes are a simple but powerful way to change the colors of your app. All elements take their default colors from the current theme.
 
-Currently their are 2 buildin themes ```:default``` and ```:light```
+Currently their are 3 buildin themes ```:default```, ```:basic``` and ```:light```
 
 ## Use a theme
 ```ruby
