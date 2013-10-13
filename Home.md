@@ -11,7 +11,7 @@ Get an idea how the things work, start with the screen overfew.
 ***
 ## Drawable objects
 
-*  [Basic Objects](wiki/Basic Objects) lines, boxes, circles, text$
+*  [Basic Objects](wiki/Basic Objects) lines, boxes, circles, text
 *  [Tables](wiki/Tables) sortable tables
 *  [Textfields](wiki/Textfields) text input with textfields
 *  [FIGlet Fonts](wiki/FIGlet Fonts) epic fonttype
