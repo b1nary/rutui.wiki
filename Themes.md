@@ -4,19 +4,19 @@ Currently their are 3 buildin themes ```:default```, ```:basic``` and ```:light`
 
 ## Use a theme
 ```ruby
-Theme.use :light
+RuTui::Theme.use :light
 ```
 
 ## Set or get (current) theme value
 You can use this on the default theme values or create own, themes are fully flexible.
 ```ruby
-Theme.get KEY
-Theme.set KEY, VALUE
+RuTui::Theme.get KEY
+RuTui::Theme.set KEY, VALUE
 ```
 
 ## Create theme
 ```ruby
-Theme.create :new_theme, {
+RuTui::Theme.create :new_theme, {
 	:background => Pixel.new(236,234,":"), # background pixel
 	:border => Pixel.new(144,234,"-"), # border pixel
 	:textcolor  => 11, # foreground color
@@ -26,5 +26,5 @@ Theme.create :new_theme, {
 
 ## Delete theme
 ```ruby
-Theme.delete :new_theme
+RuTui::Theme.delete :new_theme
 ```
