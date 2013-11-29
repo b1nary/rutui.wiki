@@ -9,7 +9,7 @@ Simple examples of what you can do with ScreenManager is on the [Basic Screen wi
 * ```RuTui::ScreenManager.get_screen :name``` return screen
 * ```RuTui::ScreenManager.refit``` refit to terminal window
 * ```RuTui::ScreenManager.draw``` draw current screen
-* ```RuTui::ScreenManager.loop`` buildin loop
+* ```RuTui::ScreenManager.loop``` buildin loop
 
 ## Howto Loop
 The loop blocks on key events. (If you want to make an ongoing loop, but autodraw to false and create an thread which triggers ```RuTui::ScreenManager.draw``` again and again.
