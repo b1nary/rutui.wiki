@@ -53,7 +53,7 @@ end
 ## Add & remove rows
 ```ruby
 @table.add [4,"Another","Random","Row"]
-@table.delte 3
+@table.delete 3
 ```
 
 ## Read and set data
