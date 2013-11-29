@@ -1,6 +1,6 @@
 # Colors!
 
-We have colors, lots of them! or have we? Atleast in Linux's xterm are 255 Colors available, please report if you test on other plattforms. Except windows, until there is an offical support from my side. (Also in future this would be limited to 16 colors i guess) ANYWAY... There are Colors!!!  
+We have colors, lots of them! or have we? Atleast in Linux's xterm are 255 Colors available, please report if you test on other plattforms. Except windows, there you need something like [Ansicon](https://github.com/adoxa/ansicon). Anyway, there are Colors!!!  
 
 ![available Colors](http://i.imgur.com/l22AQEq.png)
 
