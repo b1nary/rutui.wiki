@@ -1,4 +1,4 @@
-In RuTui everything you draw, gets drawn on an screen object. The screenobject has the size of your terminal and wont draw things which are out of his index. Another cool thing you can do with a screen is placing it (or mulitple) into an [ScreenManager](wiki/ScreenManager).
+In RuTui everything you draw, gets drawn on an screen object. The screenobject has the size of your terminal and wont draw things which are out of his index. Another cool thing you can do with a screen is placing it (or mulitple) into an [ScreenManager](ScreenManager).
 
 ## Basic screen
 At first we need to create a screen
