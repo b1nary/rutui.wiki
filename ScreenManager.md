@@ -7,6 +7,7 @@ Simple examples of what you can do with ScreenManager is on the [Basic Screen wi
 * ```RuTui::ScreenManager.get_current``` get current screen (name symbol)
 * ```RuTui::ScreenManager.set_current :name``` set current screen
 * ```RuTui::ScreenManager.get_screen :name``` return screen
+* ```RuTui::ScreenManager.get_current_screen``` return current screen
 * ```RuTui::ScreenManager.refit``` refit to terminal window
 * ```RuTui::ScreenManager.draw``` draw current screen
 * ```RuTui::ScreenManager.loop``` buildin loop
