@@ -109,3 +109,15 @@ RuTui::Circle.new({ :x => 10, :y => 20, :radius => 10 })
 ```
 
 "**Read more about the _Circle_ class ~ rDoc**":http://rubydoc.info/github/b1nary/rutui/Circle
+
+***
+
+h2. <a name="Dot">~</a> Dot - Single pixel object
+
+Just a single pixel/dot.
+
+``` ruby
+RuTui::Dot.new({ :x => 10, :y => 20, :pixel => Pixel.random })
+```
+
+"**Read more about the _Dot_ class ~ rDoc**":http://rubydoc.info/github/b1nary/rutui/Dot
