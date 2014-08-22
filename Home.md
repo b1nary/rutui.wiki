@@ -1,7 +1,7 @@
 ***
 ### Welcome to the RuTui wiki!
 
-Get an idea how the things work, start with the screen overfew.
+Get an idea how the things work, start with the screen overview.
 
 *  [Screens](wiki/Basic Screen) build a basic screen and more
 *  [ScreenManager](wiki/ScreenManager) build a basic screen and more
