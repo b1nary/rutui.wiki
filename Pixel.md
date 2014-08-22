@@ -4,12 +4,17 @@ I considered the pixel class way to simple to document it, but it is a central p
 
 ## So how to use them?
 
-     Pixel.new([FOREGROUND], [BACKGROUND], [CHAR])
-     Pixel.random [CHAR]
+``` ruby
+Pixel.new([FOREGROUND], [BACKGROUND], [CHAR])
+Pixel.random [CHAR]
+```
 
 As you see all parameters are optional.
 Also you can access them all directly like:
 
-     pixel.fg = 12
-     pixel.bg = 15
-     pixel.symbol = "X"
+``` ruby
+pixel = Pixel.new
+pixel.fg = 12
+pixel.bg = 15
+pixel.symbol = "X"
+```
