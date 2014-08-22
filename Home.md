@@ -7,6 +7,7 @@ Get an idea how the things work, start with the screen overview.
 *  [ScreenManager](wiki/ScreenManager) build a basic screen and more
 *  [Colors](wiki/Colors) colors, colors, colors!
 *  [Themes](wiki/Themes) Create and manipulate themes
+*  [Pixel](wiki/Pixel) The most essential part of rutui
 
 ***
 ## Drawable objects
