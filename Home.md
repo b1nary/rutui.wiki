@@ -18,7 +18,7 @@ Get an idea how the things work, start with the screen overview.
 *  [AXX Images](wiki/AXX Images) Simple image system
 *  [Sprites](wiki/Sprites) Sprites & animations
 
-### Form elements
+#### Form elements
 *  [Textfields](wiki/Textfields) text input with textfields
 *  [Radio](wiki/Radio) radio buttons
 *  [Checkbox](wiki/Checkbox) checkboxes
