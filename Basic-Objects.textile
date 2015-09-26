@@ -6,7 +6,7 @@ There are some different Objects already, but it's easy to create your own if yo
 puts "Some epic objects!"
 ```
 
-before you wonder, all attributes you can set to objects are normally aviable as public attributes.
+before you wonder, all attributes you can set to objects are normally available as public attributes.
 ``` ruby
 line.length = 20
 line.create # Needs to be re-created
@@ -25,13 +25,13 @@ line.create # Needs to be re-created
 
 h2. <a name="BaseObject">~</a> BaseObject - the most basic one
 
-All Objects are just childs from this object, you can easily avoid this for your future objects but the implementeded one all use it. You can also easily take this class to create simple objects like that:
+All Objects are just children from this object, you can easily avoid this for your future objects but the implemented one all use it. You can also easily take this class to create simple objects like that:
 
 ``` ruby
 obj = RuTui::BaseObject.new({ :x => 2, :y => 2, :obj =>  [[RuTui::Pixel.random,nil],[nil,RuTui::Pixel.random]] })
 ```
 
-One if the things you can do with an BaseObject (and all childs for sure) is moving objects
+One if the things you can do with an BaseObject (and all children for sure) is moving objects
 ``` ruby
 obj.move(-2,2) # Move relative
 obj.set_position(10,12) # Set Position on map
