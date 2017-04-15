@@ -3,7 +3,7 @@
 
 Get an idea how the things work, start with the screen overview.
 
-*  [Screens](wiki/Basic_Screen) build a basic screen and more
+*  [Screens](wiki/Basic%20Screen) build a basic screen and more
 *  [ScreenManager](wiki/ScreenManager) build a basic screen and more
 *  [Colors](wiki/Colors) colors, colors, colors!
 *  [Themes](wiki/Themes) Create and manipulate themes
