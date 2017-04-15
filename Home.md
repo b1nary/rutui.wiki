@@ -12,10 +12,10 @@ Get an idea how the things work, start with the screen overview.
 ***
 ## Drawable objects
 
-*  [Basic Objects](wiki/Basic Objects) lines, boxes, circles, text
+*  [Basic Objects](wiki/Basic%20Objects) lines, boxes, circles, text
 *  [Tables](wiki/Tables) sortable tables
-*  [FIGlet Fonts](wiki/FIGlet Fonts) epic fonttype
-*  [AXX Images](wiki/AXX Images) Simple image system
+*  [FIGlet Fonts](wiki/FIGlet%20Fonts) epic fonttype
+*  [AXX Images](wiki/AXX%20Images) Simple image system
 *  [Sprites](wiki/Sprites) Sprites & animations
 
 #### Form elements
