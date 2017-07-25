@@ -84,7 +84,7 @@ box.corner = Pixel.new(11,11,"#")
 box.create
 ```
 
-"**Read more about the _Box_ class ~ rDoc**":http://rubydoc.info/github/b1nary/rutui/Box
+"**Read more about the _Box_ class ~ rDoc**":http://www.rubydoc.info/github/b1nary/rutui/RuTui/Box
 
 ***
 
