@@ -21,7 +21,7 @@ screen = RuTui::Screen.new
 	], # cols definitions, NOTE: :max_length & :length
 	:header => true, # show the header
 	:hover => 32, # hover color (default: none)
-	:background => 30 # background color (default: by theme)
+	:background => 30, # background color (default: by theme)
 	:foreground => 122 # foreground color (default: by theme)
 })
 screen.add @table
