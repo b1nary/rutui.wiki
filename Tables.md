@@ -28,7 +28,7 @@ screen.add @table
 ```
 
 ## Table sorting
-Basicly you just tell the table which column should be ordered
+Just tell the table which column should be ordered
 
 ```ruby
 @table.sort 1
